@@ -5,6 +5,7 @@ import { Footer } from "@/components/Footer";
 import { FloatingCTA } from "@/components/FloatingCTA";
 import { site } from "@/lib/site";
 import "./globals.css";
+import OjdznCredit from "../components/OjdznCredit";
 
 const grotesk = Inter_Tight({
   variable: "--font-grotesk",
@@ -71,6 +72,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         <main>{children}</main>
         <Footer />
+        <OjdznCredit from="brea" />
         <FloatingCTA />
       </body>
     </html>
